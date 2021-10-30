@@ -2,7 +2,28 @@ The purpose of this package is to download the datasets from online. These datas
 
 # Usage
 
-## Stand-Alone Usage
+## Script Implementation
+
+This package can be imported into your python projects with the following command:
+
+```python
+import JapaneseDownload.download as jd
+```
+
+Once imported and a `data` folder exists in the current directory, you can use the following to download the specific packages you require:
+
+```python
+# Download JMdict
+jd.loadJMdict()
+
+# Download KANJIDIC
+jd.loadKANJIDIC()
+
+# Download KRADFILE/RADKFILE
+jd.loadRadicals()
+```
+
+## Stand-Alone
 
 This package can be used outside of a python script using the following terminal command:
 
@@ -16,3 +37,12 @@ This will create a data file in the current directory and download the specified
 - **JMdict**: Downloads the JMdict dataset
 - **KANJIDIC**: Downloads the KANJIDIC dataset
 - **RADICALS**: Downloads the KRADFILE/RADKFILE datasets
+
+This method will attempt to create the `data` directory if it does not exist. If the directory does exist, it will display the following message:
+
+```console
+user@computer:~$ python -m JapaneseDownload.download [dataset-name]
+File 'data' already exists. Existing files may be overwritten. Continue? [[Y]/n]:
+```
+
+Enter 'y' if you want to continue, otherwise, enter 'n' and make changes to the directory before continuing.

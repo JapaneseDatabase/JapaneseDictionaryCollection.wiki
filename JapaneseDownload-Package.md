@@ -1,4 +1,4 @@
-The purpose of this package is to download the datasets from online. These datasets are downloaded into `{current-directory}/data` directory. The datasets that can be downloaded are the JMdict, KANJIDIC, and KRADFILE/RADKFILE datasets (more info in the [acknowledgement](https://github.com/JapaneseDatabase/JapaneseDictionaryCollection/wiki/Acknowledgement))
+The purpose of this package is to download the datasets from online. These datasets are downloaded into `{current-directory}/data` directory. The datasets that can be downloaded are the JMdict, KANJIDIC, and KRADFILE/RADKFILE datasets (more info in the [Acknowledgement](https://github.com/JapaneseDatabase/JapaneseDictionaryCollection/wiki/Acknowledgement))
 
 # Usage
 

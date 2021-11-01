@@ -7,11 +7,11 @@
 ## Packages
 
 ### Japanese Downloader
-- [[JapaneseDownload-Package]]
+- [[JapaneseDownload Package]]
 
 ### Japanese Parsers
-- [[JapaneseParsers]]
-- [[JMdict-Parser]]
-- [[KANJIDIC-Parser]]
-- [[KRAD-Parser]]
-- [[RADK-Parser]]
+- [[JapaneseParsers Package]]
+- [[JMdict Parser]]
+- [[KANJIDIC Parser]]
+- [[KRAD Parser]]
+- [[RADK Parser]]

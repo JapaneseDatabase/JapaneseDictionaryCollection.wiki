@@ -77,7 +77,7 @@ yields dictionary for either Kana of non-Kana words
 '''
 ```
 
-The parseJMdict function is a generator that reads through the JMdict dataset. For input, the function needs a string representation of the JMdict dataset file path. This functions reads the xml file, parses the information, then yields each entry from the dataset. The function has two outputs, one is a boolean, the other is a dictionary with the parsed word. The boolean is used to determine which type of word the dictionary has parsed and the form that the resulting dictionary will take.
+The parseEntries function is a generator that reads through the JMdict dataset. For input, the function needs a string representation of the JMdict dataset file path. This functions reads the xml file, parses the information, then yields each entry from the dataset. The function has two outputs, one is a boolean, the other is a dictionary with the parsed word. The boolean is used to determine which type of word the dictionary has parsed and the form that the resulting dictionary will take.
 
 ### Word Contains Kana Elements (True)
 

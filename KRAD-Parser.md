@@ -10,7 +10,7 @@ def parseKRad(fileName) -> [string, list]:
     yields a list of radical characters for the Kanji character'''
 ```
 
-The parseKRAD function is a generator that read through the KRAD dataset. For input, the functions needs a string representing the KRAD dataset file path. This function reads the text file, parses the information, then yields each entry from the dataset. The function has two outputs:
+The parseKRAD function is a generator that reads through the KRAD dataset. For input, the functions needs a string representing the KRAD dataset file path. This function reads the text file, parses the information, then yields each entry from the dataset. The function has two outputs:
 
 1. A string representing the Kanji
 2. A list of strings representing the radicals in the character

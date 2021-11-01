@@ -3,7 +3,7 @@ The parseKRAD module is used to parse the [KRAD](https://github.com/JapaneseData
 ## parseKRAD
 
 ```python
-def parseKRad(fileName):
+def parseKRad(fileName) -> [string, list]:
     '''Parses all Kanjis and their radicals in the file
     fileName - file location for the KRAD dataset
     yields the Kanji character

@@ -1,4 +1,4 @@
-The parseRKAD module is used to parse the [KRAD](https://github.com/JapaneseDatabase/JapaneseDictionaryCollection/wiki/Acknowledgement#radkfilekradfile) dataset.
+The parseKRAD module is used to parse the [KRAD](https://github.com/JapaneseDatabase/JapaneseDictionaryCollection/wiki/Acknowledgement#radkfilekradfile) dataset.
 
 ## parseKRAD
 

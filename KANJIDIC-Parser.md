@@ -1,3 +1,4 @@
+# Dataset
 The parseKANJIDIC module is used to parse the [KANJIDIC](https://github.com/JapaneseDatabase/JapaneseDictionaryCollection/wiki/Acknowledgement#kanjidic2) dataset. The dataset is stored with the following structure:
 
 ```xml
@@ -29,7 +30,8 @@ The parseKANJIDIC module is used to parse the [KANJIDIC](https://github.com/Japa
         <nanori> # Japanese reading for names
 ```
 
-## parserKANJIDIC
+# Usage
+## Parsing Function
 
 ```python
 def parseCharacter(xmlFile) -> [string, list, list, list, list, string, string, list, list, string, string, list, list, list, list, list, list, list, list, list]:
@@ -80,3 +82,17 @@ The parseCharacter function is a generator that reads through the KANJIDIC datas
 17. A list of kunyomi readings for the character
 18. A list of meanings associated with the character
 19. A list of nanori readings for the character
+
+## Example
+Below is an example of using this function. This will read every item in the extended KANJIDIC dataset and print the character, Onyomi, and Kunyomi readings for the Kanji.
+
+```python
+from JapaneseParsers.parseKANJIDIC import parseCharacter
+import os
+
+for kanjiItem in parseCharacter(os.path.join('data', 'kradzip', 'kanjidic2.xml')):
+    print(kanjiItem[0])
+    print('\tOnyomi:  ' + ', '.join(kanjiItem[15]))
+    print('\tKunyomi: ' + ', '.join(kanjiItem[16]))
+    print()
+```

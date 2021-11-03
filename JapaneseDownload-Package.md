@@ -2,6 +2,15 @@ The purpose of this package is to download the datasets from online. These datas
 
 # Usage
 
+As stated above, the functions in this package download a files to the `{current-directory}/data` directory. Most functions will create a file with the dataset; however, the KRADFILE and RADKFILE datasets are stored together in a file. With that said, the files for each dataset are as follows:
+
+- JMdict : `{current-directory}/data/JMdict_e_examp.xml`
+- KANJIDIC : `{current-directory}/data/kanjidic2.xml`
+- KRADFILE : `{current-directory}/data/kradzip/kradfile`
+- KRADFILE_extended : `{current-directory}/data/kradzip/kradfile2`
+- RADKFILE : `{current-directory}/data/kradzip/radkfile`
+- RADKFILE_extended : `{current-directory}/data/kradzip/radkfile2`
+
 ## Script Implementation
 
 This package can be imported into your python projects with the following command:
@@ -14,13 +23,13 @@ Once imported and a `data` folder exists in the current directory, you can use t
 
 ```python
 # Download JMdict
-jd.loadJMdict()
+fileName = jd.loadJMdict()
 
 # Download KANJIDIC
-jd.loadKANJIDIC()
+fileName = jd.loadKANJIDIC()
 
 # Download KRADFILE/RADKFILE
-jd.loadRadicals()
+fileName = jd.loadRadicals()
 ```
 
 ## Stand-Alone

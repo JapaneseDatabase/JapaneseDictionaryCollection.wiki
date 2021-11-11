@@ -90,7 +90,7 @@ Below is an example of using this function. This will read every item in the ext
 from JapaneseParsers.parseKANJIDIC import parseCharacter
 import os
 
-for kanjiItem in parseCharacter(os.path.join('data', 'kradzip', 'kanjidic2.xml')):
+for kanjiItem in parseCharacter(os.path.join('data', 'kanjidic2.xml')):
     print(kanjiItem[0])
     print('\tOnyomi:  ' + ', '.join(kanjiItem[15]))
     print('\tKunyomi: ' + ', '.join(kanjiItem[16]))
